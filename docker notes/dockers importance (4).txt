@@ -1,0 +1,12 @@
+Docker simplifies deployment, one of the biggest challenges in software development is ensuring that applications work
+consistently across different machines. Docker solves this by creating  a consistent environment from development all the
+way to production.
+
+Docker improves efficiency, traditional virtual machines can be resource heavy and slow to start, whereas docker containers
+are lightweight and share the host systems kernel which allows them to be started instantly. This enhances scalability
+because containers can be started rapidly which is more efficient for testing and deployment.
+
+Docker also enhances collaboration, docker makes it easy share development environments and applications with team members.
+Instead of setting up complex environments on each developers machine, docker images can be created and shared across the
+whole team. This makes sure that everyone is working on the same environment, it will also make sure that the application
+works the same on everyone’s machine

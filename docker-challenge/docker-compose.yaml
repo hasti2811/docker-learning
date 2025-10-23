@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    container_name: flask-app-redis
+    ports:
+      - 2501:2501
+    depends_on:
+      - redis
+  redis:
+    image: redis:latest
+    container_name: redis-con
+    ports:
+      - 6379:6379
+    volumes:
+      - redis-data:/data
+volumes:
+  redis-data:

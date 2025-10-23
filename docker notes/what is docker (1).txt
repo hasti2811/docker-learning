@@ -1,0 +1,27 @@
+docker is a tool used for containerisation that is used to package an application (including everything it needs to run)
+into something called a container.
+
+containers are lightweight, portable, isolated (doesn't affect other apps), and consistent (runs the same everywhere)
+
+applications behaved differently across environments (different OS, dependencies etc), docker fixes this by bundling
+everything the app needs (OS libraries, runtime, config) into one container image, so that when you run the docker container,
+it runs exactly the same everywhere.
+
+for example lets say I am making a full stack application where I am using NodeJS as the runtime to allow javascript to be
+my programming language for the backend. I would need to install nodejs on my computer and install node packages in my
+working directory.
+
+if someone forks my repo and tries to run it on their machine it will fail because on their machine they don't have node
+installed. docker packages up everything the app needs to run so that when you run the docker container, it runs
+with everything it needs in an isolated environment.
+
+docker is an open platform for developing, shipping and running applications in containers.
+
+the docker engine is the core service that manages containers, its what powers the whole thing. its responsible for creating
+and running containers based on the instructions which are the dockerfiles.
+
+the docker hub is the place where you can find and share container images, you can pull official images, or images made by
+others, you can also share your own images.
+
+docker compose is a tool used to run multi-container docker applications. imagine your app has a database, backend and
+cache, docker compose will orchestrate these containers together.

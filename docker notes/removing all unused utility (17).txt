@@ -1,0 +1,6 @@
+to remove all unused images, containers, and networks with one command run this command:
+
+docker system prune
+
+this command removes all stopped containers, all networks used by at least one container, all dangling images and all
+dangling build cache
